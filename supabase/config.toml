@@ -1,0 +1,10 @@
+# Supabase local development config
+# See https://supabase.com/docs/guides/cli/config
+
+project_id = "utp-smart-registration"
+
+[api]
+enabled = true
+
+[db]
+major_version = 15

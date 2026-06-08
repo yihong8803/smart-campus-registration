@@ -1,0 +1,62 @@
+/**
+ * UTP Smart Registration — Global Color Palette
+ * Edit values here to retheme the entire application.
+ */
+
+:root {
+  /* Core brand */
+  --utp-white: #ffffff;
+  --utp-blue: #082e67;
+  --utp-blue-hover: #0a3d85;
+  --utp-blue-light: #e8eef5;
+  --utp-brown: #c67d03;
+  --utp-brown-hover: #a86802;
+  --utp-brown-light: #fdf6e8;
+
+  /* Supporting neutrals */
+  --utp-grey-brown: #92671d;
+  --utp-grey-brown-muted: #625337;
+  --utp-slate: #343f51;
+  --utp-slate-muted: #5c6678;
+  --utp-border: #e2e8f0;
+  --utp-surface: #f8fafc;
+  --utp-surface-elevated: #ffffff;
+
+  /* Semantic aliases (used by components) */
+  --color-background: var(--utp-white);
+  --color-foreground: var(--utp-slate);
+  --color-card: var(--utp-surface-elevated);
+  --color-card-foreground: var(--utp-slate);
+  --color-primary: var(--utp-blue);
+  --color-primary-foreground: var(--utp-white);
+  --color-secondary: var(--utp-slate);
+  --color-secondary-foreground: var(--utp-white);
+  --color-tertiary: var(--utp-brown);
+  --color-tertiary-foreground: var(--utp-white);
+  --color-tertiary-light: var(--utp-brown-light);
+  --color-muted: var(--utp-surface);
+  --color-muted-foreground: var(--utp-grey-brown-muted);
+  --color-accent: var(--utp-blue-light);
+  --color-accent-foreground: var(--utp-blue);
+  --color-destructive: #dc2626;
+  --color-destructive-foreground: var(--utp-white);
+  --color-border: var(--utp-border);
+  --color-input: var(--utp-border);
+  --color-ring: var(--utp-blue);
+  --color-sidebar: var(--utp-blue);
+  --color-sidebar-foreground: var(--utp-white);
+  --color-sidebar-muted: rgba(255, 255, 255, 0.72);
+  --color-sidebar-accent: rgba(255, 255, 255, 0.12);
+  --color-sidebar-active: var(--utp-brown);
+  --color-success: #15803d;
+  --color-success-bg: #dcfce7;
+  --color-warning: var(--utp-brown);
+  --color-warning-bg: var(--utp-brown-light);
+  --color-chart-primary: var(--utp-blue);
+  --color-chart-secondary: var(--utp-brown);
+  --shadow-sm: 0 1px 2px rgba(52, 63, 81, 0.06);
+  --shadow-md: 0 4px 12px rgba(52, 63, 81, 0.08);
+  --shadow-lg: 0 12px 32px rgba(8, 46, 103, 0.1);
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
